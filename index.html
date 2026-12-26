@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090b12">
+  <meta name="description" content="Support KRACK's free tools and independent open-source development.">
+  <title>Support KRACK — Crypto Donations</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #090b12; --panel: #111522; --panel2: #171d2d;
+      --text: #f4f6ff; --muted: #a6aec3; --line: #293149;
+      --accent: #8b7cff; --accent2: #42d6c5;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; color: var(--text);
+      background:
+        radial-gradient(ellipse at 15% 0%, rgba(104,85,255,.20), transparent 38%),
+        radial-gradient(ellipse at 90% 25%, rgba(40,201,190,.10), transparent 32%),
+        var(--bg);
+      font: 16px/1.6 system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+    }
+    a { color: inherit; }
+    .wrap { width: min(1080px, calc(100% - 32px)); margin: auto; }
+    header { display:flex; align-items:center; justify-content:space-between; padding:25px 0; }
+    .brand { display:flex; align-items:center; gap:12px; font-weight:800; letter-spacing:.16em; }
+    .logo {
+      width:38px; height:38px; display:grid; place-items:center; border-radius:12px;
+      color:white; font-weight:900; letter-spacing:0;
+      background:linear-gradient(135deg,var(--accent),#4d45a8);
+      box-shadow:0 8px 30px rgba(139,124,255,.25);
+    }
+    .tag { border:1px solid var(--line); color:var(--muted); border-radius:99px; padding:6px 12px; font-size:12px; }
+    main { padding:48px 0 70px; }
+    .hero { text-align:center; max-width:760px; margin:0 auto 38px; }
+    .eyebrow { color:var(--accent2); text-transform:uppercase; letter-spacing:.18em; font-size:12px; font-weight:700; }
+    h1 { font-size:clamp(38px,7vw,68px); line-height:1.05; letter-spacing:-.045em; margin:16px 0; }
+    .gradient { background:linear-gradient(90deg,#fff 10%,#b8adff 55%,#65e6d7); color:transparent; background-clip:text; }
+    .hero p { color:var(--muted); font-size:clamp(16px,2vw,19px); margin:0 auto; }
+    .layout { display:grid; grid-template-columns:1fr minmax(320px,420px); gap:22px; align-items:start; }
+    .card { background:linear-gradient(180deg,rgba(22,28,44,.96),rgba(15,19,30,.96)); border:1px solid var(--line); border-radius:22px; padding:26px; box-shadow:0 24px 70px rgba(0,0,0,.22); }
+    h2 { margin:0 0 12px; font-size:23px; }
+    .muted { color:var(--muted); }
+    .why { display:grid; gap:16px; margin-top:26px; }
+    .reason { display:flex; gap:13px; align-items:flex-start; }
+    .symbol { flex:0 0 38px; height:38px; border-radius:12px; display:grid; place-items:center; background:#24203e; color:#c3baff; font-size:18px; }
+    .reason strong { display:block; margin-bottom:2px; }
+    .reason span:last-child { color:var(--muted); font-size:14px; }
+    .widget-card { padding:20px; }
+    .widget-head { text-align:center; margin-bottom:14px; }
+    .widget-head p { color:var(--muted); margin:0; font-size:14px; }
+    .widget-frame { width:100%; min-height:623px; border:0; border-radius:12px; background:#fff; display:block; }
+    .note { color:var(--muted); font-size:12px; margin:14px 3px 0; }
+    footer { border-top:1px solid var(--line); padding:22px 0 34px; text-align:center; color:var(--muted); font-size:13px; }
+    footer a { color:#c4bbff; text-decoration:none; }
+    @media (max-width:800px) {
+      main { padding-top:30px; }
+      .layout { grid-template-columns:1fr; }
+      .card { padding:21px; }
+      .widget-card { max-width:480px; width:100%; margin:auto; }
+      .widget-frame { min-height:623px; }
+    }
+    @media (max-width:420px) {
+      .wrap { width:min(100% - 22px,1080px); }
+      header { padding:17px 0; }
+      .tag { font-size:11px; }
+      .card { border-radius:17px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand"><span class="logo">K</span><span>KRACK</span></div>
+      <span class="tag">INDEPENDENT · OPEN SOURCE</span>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="eyebrow">Support the work</div>
+        <h1>Keep useful tools <span class="gradient">free.</span></h1>
+        <p>KRACK is built for people who value useful, accessible tools. If something here has helped you, you can support continued development with a crypto donation. Every contribution is appreciated.</p>
+      </section>
+
+      <section class="layout">
+        <div class="card">
+          <h2>Why your support matters</h2>
+          <p class="muted">Donations help with the practical costs of building and maintaining free tools.</p>
+          <div class="why">
+            <div class="reason"><span class="symbol">⌘</span><div><strong>Build new features</strong><span>More time for improvements, testing and useful ideas.</span></div></div>
+            <div class="reason"><span class="symbol">↻</span><div><strong>Maintain existing tools</strong><span>Fixes, updates and compatibility work keep projects useful.</span></div></div>
+            <div class="reason"><span class="symbol">♡</span><div><strong>Keep access open</strong><span>Help make useful software available to more people.</span></div></div>
+          </div>
+          <p class="note">Donations are voluntary. Please only contribute what you can comfortably afford.</p>
+        </div>
+
+        <div class="card widget-card">
+          <div class="widget-head">
+            <h2>Make a donation</h2>
+            <p>Choose an available cryptocurrency in the secure payment form.</p>
+          </div>
+          <!-- Public NOWPayments donation-widget identifier from the embed code.
+               Do not replace this with your secret API key. -->
+          <iframe
+            class="widget-frame"
+            src="https://nowpayments.io/embeds/donation-widget?api_key=43cedb4d-df80-4bc7-974f-4b45dd68dfa0"
+            title="KRACK cryptocurrency donation widget"
+            width="346"
+            height="623"
+            frameborder="0"
+            scrolling="no"
+            loading="lazy"
+            referrerpolicy="strict-origin-when-cross-origin">
+            Your browser cannot display the donation widget.
+          </iframe>
+          <p class="note">Payment options, minimum amounts and network availability are determined by NOWPayments.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      Built with care for the open-source community · <span>KRACK</span>
+      <div style="margin-top:7px">Payments are processed by <a href="https://nowpayments.io/" target="_blank" rel="noopener noreferrer">NOWPayments</a>.</div>
+    </footer>
+  </div>
+</body>
+</html>
